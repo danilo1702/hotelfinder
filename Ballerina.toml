@@ -1,0 +1,3 @@
+[workspace]
+title = "support-hu"
+packages = ["tickethandlingflo", "HotelFinder"]
